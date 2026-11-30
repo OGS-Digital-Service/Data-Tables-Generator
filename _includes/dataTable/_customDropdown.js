@@ -39,7 +39,7 @@
 
                 const customFilters = $('<div class="custom-filters"></div>');
 
-                initDropdown('agency_filter', 2, api, 'Agency', customFilters);
+                initDropdown('agency_filter', 1, api, 'Agency', customFilters);
                 initDropdown('type_filter', 4, api, 'Type of Action', customFilters);
                 initDropdown('category_filter', 6, api, 'Category', customFilters);
 
@@ -49,7 +49,7 @@
                         customFilters.find('select').val('');
 
                         api.search('');
-                        [2, 4, 6].forEach(function (columnIndex) {
+                        [1, 4, 6].forEach(function (columnIndex) {
                             api.column(columnIndex).search('');
                         });
 
@@ -70,7 +70,8 @@
         }
 
         function initDropdown(id, columnIndex, api, labelText, parent) {
-            const container = $('<div></div>').appendTo(parent);
+            const container = $('<div class="custom-select-container"></div>')
+                .appendTo(parent);
 
             $('<label></label>')
                 .attr('for', id)

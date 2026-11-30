@@ -42,8 +42,6 @@
         </tr>
     </thead>
 
-            {
-              
     {% if params.tableName === "phonefree"%}
     <tbody>
         {% for data in tableData %}
@@ -86,6 +84,7 @@
     <tbody>
         {% for data in tableData %}
             <tr>
+                
                 <td> {{data.action_name}} </td>
                 <td> {{data.agency}} </td>
                 <td> {{data.description_of_action}} </td>

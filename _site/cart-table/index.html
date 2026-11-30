@@ -418,6 +418,8 @@
     font-size: var(--nys-font-size-sm);
     letter-spacing: var(--nys-space-2px);
     line-height: 1.4rem;
+    text-align: center;
+    max-width: 125px;
 }
 
 .nysds-reset-button:hover {
@@ -469,9 +471,25 @@
     padding: var(--nys-space-100)
 }
 
+.custom-filters {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.custom-select-container {
+    display:flex;
+    flex-direction: column;
+}
+.custom-select {
+    width: 250px;
+}
+
+
 @media (min-width: 768px) {
     .nysds-reset-button {
         margin: 0 var(--nys-space-200);
+        max-width: 125px;
+        text-align: center;
     }
 
     .dt-search {
@@ -488,11 +506,19 @@
         width: 55%;
         margin-right: 3%;
     }
+    
+    
 
 }
 
 @media (min-width: 1024px) {
-
+    .custom-filters {
+        flex-direction: row;
+    }
+    
+.custom-select-container {
+    width: 100%;
+}
 
 }
 
@@ -1656,8 +1682,6 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
         </tr>
     </thead>
 
-            {
-              
     
     <tbody>
         
