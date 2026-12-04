@@ -23,14 +23,7 @@ data: _regReform
         text-decoration: underline;
 
     }
-    .custom-filters {
-      display: flex;
-      justify-content: space-between
-      
-    }
-    .custom-select {
-      max-width: 250px;
-    }
+    
 </style>
 
 <style>{% include '../_includes/dataTable/_datatablesResponsive.css'  %}</style>
@@ -44,9 +37,7 @@ data: _regReform
         searchPlaceholder:"search by options",
         disclaimer: "This table is for informational purposes only.",
         tableHeaders: [
-            {
-              title: "Initiative"
-            },
+            
             {
               title: "Action"
             },
@@ -55,6 +46,9 @@ data: _regReform
             },
             {
               title: "Description"
+            },
+            {
+              title: "Initiative"
             },
             {
               title: "Type of Action"

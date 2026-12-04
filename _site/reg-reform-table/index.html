@@ -418,6 +418,8 @@
     font-size: var(--nys-font-size-sm);
     letter-spacing: var(--nys-space-2px);
     line-height: 1.4rem;
+    text-align: center;
+    max-width: 125px;
 }
 
 .nysds-reset-button:hover {
@@ -469,9 +471,25 @@
     padding: var(--nys-space-100)
 }
 
+.custom-filters {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.custom-select-container {
+    display:flex;
+    flex-direction: column;
+}
+.custom-select {
+    width: 250px;
+}
+
+
 @media (min-width: 768px) {
     .nysds-reset-button {
         margin: 0 var(--nys-space-200);
+        max-width: 125px;
+        text-align: center;
     }
 
     .dt-search {
@@ -488,6 +506,8 @@
         width: 55%;
         margin-right: 3%;
     }
+    
+    
 
 }
 
@@ -511,7 +531,13 @@
 
 
 @media (min-width: 1024px) {
-
+    .custom-filters {
+        flex-direction: row;
+    }
+    
+.custom-select-container {
+    width: 100%;
+}
 
 }
 
@@ -1309,14 +1335,7 @@ html.dark .dt-container .dt-paging .dt-paging-button:active {
         text-decoration: underline;
 
     }
-    .custom-filters {
-      display: flex;
-      justify-content: space-between
-      
-    }
-    .custom-select {
-      max-width: 250px;
-    }
+    
 </style>
 
 <style>table.dataTable.dtr-inline.collapsed > tbody > tr > td.child,
@@ -1562,7 +1581,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
 
                 const customFilters = $('<div class="custom-filters"></div>');
 
-                initDropdown('agency_filter', 2, api, 'Agency', customFilters);
+                initDropdown('agency_filter', 1, api, 'Agency', customFilters);
                 initDropdown('type_filter', 4, api, 'Type of Action', customFilters);
                 initDropdown('category_filter', 6, api, 'Category', customFilters);
 
@@ -1572,7 +1591,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                         customFilters.find('select').val('');
 
                         api.search('');
-                        [2, 4, 6].forEach(function (columnIndex) {
+                        [1, 4, 6].forEach(function (columnIndex) {
                             api.column(columnIndex).search('');
                         });
 
@@ -1593,7 +1612,8 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
         }
 
         function initDropdown(id, columnIndex, api, labelText, parent) {
-            const container = $('<div></div>').appendTo(parent);
+            const container = $('<div class="custom-select-container"></div>')
+                .appendTo(parent);
 
             $('<label></label>')
                 .attr('for', id)
@@ -1726,13 +1746,13 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
     <thead class="">
         <tr>
             
-            <th scope="col">Initiative</th>
-            
             <th scope="col">Action</th>
             
             <th scope="col">Agency</th>
             
             <th scope="col">Description</th>
+            
+            <th scope="col">Initiative</th>
             
             <th scope="col">Type of Action</th>
             
@@ -1751,10 +1771,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
     <tbody>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Lowering Financial Barriers for Building Nursing Homes </td>
                 <td> Department of Health (DOH) </td>
                 <td> Reduces the 25% equity contribution nursing homes must make toward construction projects, lowering the capital threshold for facility modernization. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Guidance/Policy </td>
                 <td> Amend </td>
                 <td> Fees &amp; Fines </td>
@@ -1764,10 +1785,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Reducing Barriers for Prefabricated Housing Moves </td>
                 <td> Department of Transportation (DOT) </td>
                 <td> Eliminates the $25,000 bonding requirement for transporting manufactured homes 14–16 feet wide, reducing delivery costs for prefabricated housing. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Fees &amp; Fines </td>
@@ -1777,10 +1799,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Eliminating Fees for Commercial Measuring Devices </td>
                 <td> Department of Agriculture and Markets (AGM) </td>
                 <td> Repeals the $100 application fee for commercial weighing and measuring devices (e.g., milk meters, grocery scales, EV chargers); already-approved models are now approved at no cost. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Fees &amp; Fines </td>
@@ -1790,10 +1813,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Eliminating Fees for Leashed Tracking Dog Licenses </td>
                 <td> Department of Environmental Conservation (DEC) </td>
                 <td> Repeals the $25 application fee for leashed tracking dog licenses. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Fees &amp; Fines </td>
@@ -1803,10 +1827,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Streamlining Occupational Licensing Renewal Applications </td>
                 <td> Department of State (DOS) </td>
                 <td> Cuts required information on the renewal form by 67% for 800,000+ licensees by consolidating background questions and removing the continuing education listing; a mobile-friendly online renewal service is in development. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Technology </td>
                 <td> Amend </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -1816,10 +1841,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Streamlining Historic Preservation Reviews for Affordable Housing </td>
                 <td> Office of Parks, Recreation and Historic Preservation (Parks); Homes and Community Renewal (HCR) </td>
                 <td> Narrows the evaluation used to determine which HCR-funded projects require state historic preservation review, shortening timelines for affordable housing delivery. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Guidance/Policy </td>
                 <td> Amend </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -1829,10 +1855,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Streamlining Nurse Aide Training </td>
                 <td> Department of Health (DOH) </td>
                 <td> Reduces nurse aide training requirements from 100 to 75 hours, aligning with the federal minimum to address workforce shortages. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Workforce &amp; Credential Barriers </td>
@@ -1842,10 +1869,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Streamlining Medicaid Paperwork and Reporting for Healthcare Providers </td>
                 <td> Department of Health (DOH) </td>
                 <td> Replaces dozens of repetitive Medicaid documentation and recordkeeping requirements with a single cross-referenced standard. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Consolidate </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -1855,10 +1883,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Reducing Barriers to Entry for Nursing Home Administrators </td>
                 <td> Department of Health (DOH) </td>
                 <td> Shortens the Administrator in Training program from 12 to 9 months, expands qualifying practice areas, and lowers preceptor experience requirements from 3 years to 1. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Workforce &amp; Credential Barriers </td>
@@ -1868,10 +1897,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Digitizing Medicaid Workflows for Healthcare Providers </td>
                 <td> Department of Health (DOH) </td>
                 <td> Explicitly authorizes digital signatures and online forms for Medicaid administration. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -1881,10 +1911,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Accelerating Recertification for Addiction Services Providers </td>
                 <td> Office of Addiction Services and Supports (OASAS) </td>
                 <td> Shifts recertification review from the individual program to the organizational level, reducing duplicative document requests, site visits, and corrective action plans. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -1894,10 +1925,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Modernizing Standards for Substance Use Disorder Outpatient Programs </td>
                 <td> Office of Addiction Services and Supports (OASAS) </td>
                 <td> Technical updates to terminology and alignment with federal changes; removes the separate certification requirement for outpatient rehabilitation programs. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -1907,10 +1939,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Streamlining Incident Reporting Across Supportive Services </td>
                 <td> Office of Addiction Services and Supports (OASAS) </td>
                 <td> Allows use of the OMH digital incident reporting system, eliminating double entry for dual-licensed programs. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -1920,10 +1953,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Increasing Efficiency and Flexibility in Scheduling of Settlements </td>
                 <td> Division of Human Rights (DHR) </td>
                 <td> Removes restrictive language on scheduling and timing of settlements to speed case resolution. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -1933,10 +1967,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Cutting Paperwork for Small Daily Purchases </td>
                 <td> Office for People With Developmental Disabilities (OPWDD) </td>
                 <td> Raises the personal allowance threshold from $15 to $25, reducing paperwork for minor daily purchases. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -1946,10 +1981,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Modernizing Thruway Advertising Rules </td>
                 <td> Thruway Authority </td>
                 <td> Eliminates the permit requirement for on-premises advertising, aligning with State DOT and federal standards; affects nearly 100 roadside businesses. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -1959,10 +1995,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Modernizing Municipal Utility Billing </td>
                 <td> Department of Public Service (DPS) </td>
                 <td> Consolidates redundant bill content and timely billing requirements for gas, electric, steam, and water service; aligns with recent Public Service Law changes. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Consolidate </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -1972,10 +2009,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Digitizing Escort Vehicle Identification </td>
                 <td> Department of Motor Vehicles (DMV) </td>
                 <td> Replaces paper escort certificates with a &quot;J&quot; endorsement printed on the driver&#39;s license. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -1985,10 +2023,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Modernizing Safety Belt Approval Processes for Auto Manufacturers </td>
                 <td> Department of Motor Vehicles (DMV) </td>
                 <td> Updates 1975-era safety belt approval rules by removing physical sample requirements and recognizing AMECA in place of AAMVA. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -1998,10 +2037,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Improved Process and Forms for Requesting Claims Records </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Revises the records request process and forms to eliminate deficiencies; cuts processing to 7 business days (10 fewer) and saves staff up to 100 hours monthly across 3,000+ requests. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Guidance/Policy </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2011,10 +2051,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Narrowing the Asian Longhorned Beetle Quarantine Areas </td>
                 <td> Department of Agriculture and Markets (AGM) </td>
                 <td> Narrows the quarantine area following successful eradication, lifting wood movement restrictions on maple and timber industries. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2024,10 +2065,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Digital Access to Public Hearings </td>
                 <td> Division of Human Rights (DHR) </td>
                 <td> Authorizes video conferencing, online submissions, and e-filing for public hearings. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2037,10 +2079,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Streamlining the Victim Compensation Process </td>
                 <td> Office of Victim Services (OVS) </td>
                 <td> Allows digital document submission, adds rideshare as a compensable expense, raises the burial reimbursement cap, and removes the law enforcement reporting prerequisite for services. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Eligibility &amp; Access </td>
@@ -2050,10 +2093,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Modernizing Crime Victim Programs </td>
                 <td> Office of Victim Services (OVS) </td>
                 <td> Expands activities eligible for local program funding and removes information requests the office no longer needs. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Eligibility &amp; Access </td>
@@ -2063,10 +2107,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Updating No-Fault Insurance Forms </td>
                 <td> Department of Financial Services (DFS) </td>
                 <td> Supports online portal submission of no-fault insurance forms, replacing paper processes for hundreds of thousands of annual arbitration requests. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2076,10 +2121,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Modernizing the MWBE Program </td>
                 <td> Empire State Development (ESD) </td>
                 <td> Package of updates including a Professional Declaration of Eligibility (≈50% faster review for licensed professionals), mandatory liaison training, quarterly agency reporting, and clarified eligibility and utilization plan procedures. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -2089,10 +2135,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Expanding Telehealth in Assisted Living </td>
                 <td> Department of Health (DOH) </td>
                 <td> Guidance clarifies that telehealth may be used in Adult Care Facility and Assisted Living settings following an initial in-person assessment. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Guidance/Policy </td>
                 <td> New </td>
                 <td> Eligibility &amp; Access </td>
@@ -2102,10 +2149,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Increasing Flexibility for Mental Health Clinics </td>
                 <td> Office of Mental Health (OMH) </td>
                 <td> Adds flexibility for MHOTRS providers to address health-related social needs and preventive interventions, and sets standards for safe discharge from inpatient and emergency settings. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Eligibility &amp; Access </td>
@@ -2115,10 +2163,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Streamlining Certification for Detox and Rehab Facilities </td>
                 <td> Office of Addiction Services and Supports (OASAS) </td>
                 <td> Creates a single certification covering both detoxification and inpatient rehabilitation services. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Consolidate </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -2128,10 +2177,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Expanding Access and Reducing Barriers for the Addiction Services Workforce </td>
                 <td> Office of Addiction Services and Supports (OASAS) </td>
                 <td> Expands the Qualified Health Professional definition to include credentialed prevention professionals and specialists with bachelor&#39;s degrees. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Workforce &amp; Credential Barriers </td>
@@ -2141,10 +2191,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Making It Easier for Relatives to Foster </td>
                 <td> Office of Children and Family Services (OCFS) </td>
                 <td> Establishes separate, flexible standards for kinship foster homes. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Eligibility &amp; Access </td>
@@ -2154,10 +2205,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Reducing Red Tape in Public Assistance Programs </td>
                 <td> Office of Temporary and Disability Assistance (OTDA) </td>
                 <td> Allows domestic violence survivors to self-attest for program requirement waivers in place of credibility assessments; raises the non-fraud overpayment recovery threshold from $125 to $2,500. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Eligibility &amp; Access </td>
@@ -2167,10 +2219,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Improving Administration of SSA Benefits </td>
                 <td> Office for People With Developmental Disabilities (OPWDD) </td>
                 <td> Loosens restrictive rules governing provider management of SSA benefits for individuals in care. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2180,10 +2233,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Rescinding Y2K Bug Guidelines </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Rescinds late-1990s guidelines addressing the Y2K date bug. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2193,10 +2247,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Air Contaminant Standards </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes 1970s air contaminant control standards preempted by federal OSHA requirements. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2206,10 +2261,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: 1920s Building Code </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes a 1920s building code superseded by local municipal codes and modern state building standards. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2219,10 +2275,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Ionizing Radiation Rules </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes radiation safety rules for which DOH assumed responsibility following 2008 legislative changes. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2232,10 +2289,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Laser Examining Board </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes regulations tied to the laser examining board dissolved by the Legislature in 2006. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2245,10 +2303,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Invalid Licensing and Inspection Fees </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes licensing and inspection fees invalidated by the transfer of oversight to DOH. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2258,10 +2317,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: 9/11 Recovery Contract Registry </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes the 9/11 recovery contract registry following repeal of the underlying law in 2008. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2271,10 +2331,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Truck and Bus Driving Hours </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes driving hour rules for truck and bus operators superseded by the State Transportation Law. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2284,10 +2345,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Women Working After Midnight Permit </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes an unenforced 1950s rule requiring restaurant owners to obtain a permit for women to work after midnight. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2297,10 +2359,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Employment Standards for 14- and 15-Year-Olds </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes 1960s-era employment standards for minors superseded by modern Labor Law protections. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2310,10 +2373,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: 1973 Youth Safety Program Approval </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes an unused 1973 approval process for youth machinery safety programs. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2323,10 +2387,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Labor Dispute Investigation Procedures </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes procedural rules for investigating labor disputes, now handled by PERB. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2336,10 +2401,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Homemaker Program Training Allowances </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes 1974 and 1980s training allowance rules replaced by federal USDOL programs or discontinued. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2349,10 +2415,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Council of Contracting Agencies </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes requirements for the inactive 1980s Council of Contracting Agencies. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Mandated Boards, Commissions &amp; Councils </td>
@@ -2362,10 +2429,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Labor Statistics Calculation Method </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes a superseded method for calculating labor statistics. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2375,10 +2443,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Repealing Outdated Labor Regulations: Food Stamp Placeholder Sections </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Removes empty placeholder sections on food stamps. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2388,10 +2457,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 1 </td>
+                
                 <td> Rescinding Pandemic-Era Mandates in OMH Facilities </td>
                 <td> Office of Mental Health (OMH) </td>
                 <td> Repeals COVID-19 vaccination requirements for staff in OMH facilities. </td>
+                <td> EXPRESS NY Phase 1 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2401,10 +2471,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Expanding the Supply of Child Care Educators </td>
                 <td> Office of Children and Family Services (OCFS) </td>
                 <td> Adds 18 eligible fields of study (e.g., Business Administration, Psychology, Nursing) that qualify educators for group teacher and director roles. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Workforce &amp; Credential Barriers </td>
@@ -2414,10 +2485,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Reducing Delays Due to Duplicative Background Checks for Child Care Educators </td>
                 <td> Office of Children and Family Services (OCFS) </td>
                 <td> Removes the repeat State Central Register check and medical statement when an approved educator joins a new program or site; 5-year renewal is retained. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2427,10 +2499,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Making It Easier to Operate Child Care in School Buildings </td>
                 <td> Office of Children and Family Services (OCFS); State Education Department (SED) </td>
                 <td> OCFS will waive overlapping facility requirements for school-age child care in school buildings that comply with SED regulations. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2440,10 +2513,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Broadening Pathways for Child Care Educators to Grow Their Careers </td>
                 <td> Office of Children and Family Services (OCFS) </td>
                 <td> Allows educators with a CDA and extensive qualifying experience to serve as directors without pursuing a bachelor&#39;s degree. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Workforce &amp; Credential Barriers </td>
@@ -2453,10 +2527,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Providing Flexibility for Child Care Directors to Serve Multiple Sites </td>
                 <td> Office of Children and Family Services (OCFS) </td>
                 <td> Extends the multi-site director arrangement from school-age programs to day care centers, allowing directors to cover two sites. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Workforce &amp; Credential Barriers </td>
@@ -2466,10 +2541,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Faster Certification for Mental Health Services </td>
                 <td> Office of Mental Health (OMH) </td>
                 <td> Updates the Prior Approval Review process to allow reclassification of project review level based on community impact, complexity, and cost; ~1,700 programs affected. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Permitting, Licensing &amp; Certification </td>
@@ -2479,10 +2555,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Reducing Reporting Frequency for Nursing Homes </td>
                 <td> Department of Health (DOH) </td>
                 <td> Reduces HERDS bed census reporting from weekly to monthly for 598 nursing homes. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2492,10 +2569,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Streamlining Home Care Agency Reporting </td>
                 <td> Department of Health (DOH) </td>
                 <td> Folds a redundant LHCSA report into the annual registration process for ~1,200 home care providers. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Consolidate </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2505,10 +2583,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Virtual Casework for Young Adults in Foster Care </td>
                 <td> Office of Children and Family Services (OCFS) </td>
                 <td> Permits virtual caseworker visits, with informed consent, for youth 18+ in foster care and youth discharged but under district supervision. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2518,10 +2597,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Modernizing Community College Residency Rules </td>
                 <td> State University of New York (SUNY) </td>
                 <td> Replaces out-of-state tuition penalties for missing the 30-day residency filing deadline with a late fee; removes redundant residency certificates for dual-enrolled high school students. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Fees &amp; Fines </td>
@@ -2531,10 +2611,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Authorizing Tuition Liability Waivers for Student Hardship </td>
                 <td> State University of New York (SUNY) </td>
                 <td> Allows campuses to waive tuition liability for students facing emergencies in the second half of a term. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Fees &amp; Fines </td>
@@ -2544,10 +2625,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Safeguarding Affordable Housing in Rural Communities </td>
                 <td> Homes and Community Renewal (HCR) </td>
                 <td> First RRAP update in 15 years; authorizes direct state rent subsidies and oversight as federal loans mature and subsidies expire. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Eligibility &amp; Access </td>
@@ -2557,10 +2639,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Modernizing the Department of Labor Payroll System </td>
                 <td> Department of Labor (DOL) </td>
                 <td> Payroll portal upgrades: saved employee profiles, pre-populated data, bulk upload, in-system guidance, and a submission window extended from 30 to 44 days; ~50,000 small businesses, 11,000+ hours saved annually. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Technology </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2570,10 +2653,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Expanding Charitable Fundraising Through Beverage Labeling </td>
                 <td> State Liquor Authority (SLA) </td>
                 <td> Advisory interpretation allowing alcohol labels to feature charitable donation partnerships. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> New </td>
                 <td> Eligibility &amp; Access </td>
@@ -2583,10 +2667,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Updating Divisible Load Permit Eligibility for Freight Carriers </td>
                 <td> Department of Transportation (DOT) </td>
                 <td> Repeals the rule limiting divisible load permits to NY-registered vehicles, conforming regulation to current practice. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2596,10 +2681,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Modernizing International Financial Filings </td>
                 <td> Department of Financial Services (DFS) </td>
                 <td> Updates supervisory policy to accept digital official certificates for legalization of foreign documents. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2609,10 +2695,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Streamlining Bank Subsidiary Investment Rules </td>
                 <td> Department of Financial Services (DFS) </td>
                 <td> Removes duplicative paperwork when banks and trust companies invest in operating subsidiaries and other businesses. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2622,10 +2709,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Modernizing Community Safety and Crime Prevention Rules </td>
                 <td> Division of Criminal Justice Services (DCJS) </td>
                 <td> Repeals 1983 crime prevention regulations superseded by GIVE, SNUG, and RISE. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2635,10 +2723,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Rescinding Outdated Property Access Guidance </td>
                 <td> Department of Environmental Conservation (DEC) </td>
                 <td> Rescinds two redundant memos on private property access language in mineral resource permits. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2648,10 +2737,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Correcting Permit Fee Refund Guidance </td>
                 <td> Department of Environmental Conservation (DEC) </td>
                 <td> Rescinds outdated guidance on fees for withdrawn drilling permits to align with state law and practice. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Fees &amp; Fines </td>
@@ -2661,10 +2751,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Outdated Wildlife Management Area Regulations </td>
                 <td> Department of Environmental Conservation (DEC) </td>
                 <td> Repeals property-specific WMA rules in favor of a single statewide public use framework. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2674,10 +2765,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Updating Environmental Protection Fund Regulations </td>
                 <td> Office of Parks, Recreation and Historic Preservation (OPRHP) </td>
                 <td> Technical corrections to the website URL, regional office addresses, and a section cross-reference. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2687,10 +2779,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Modernizing Labor Relations Claims and Dispute Procedures </td>
                 <td> Public Employment Relations Board (PERB) </td>
                 <td> Updates procedures under SERA and the Farm Laborers&#39; Fair Labor Practices Act: e-signatures for showing of interest, filing time limits for improper practice charges, employer petitions on representation, and conduct rules. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2700,10 +2793,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Authorizing Electronic Filing and Eliminating Fax and Copy Requirements </td>
                 <td> Public Employment Relations Board (PERB) </td>
                 <td> Formally allows electronic filing of documents and pleadings, eliminates fax communications and unnecessary copy filing. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2713,10 +2807,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Eliminating Unnecessary Verification Requirements and Updating Affirmation Standards </td>
                 <td> Public Employment Relations Board (PERB) </td>
                 <td> Conforms affirmation forms to current CPLR standards. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2726,10 +2821,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Standardizing Motion Practice and Allowing Oral Summations </td>
                 <td> Public Employment Relations Board (PERB) </td>
                 <td> Standardizes motion practice and permits oral summations in place of written closing briefs. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2739,10 +2835,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Technical Corrections and Repealing Outdated Publication Rules </td>
                 <td> Public Employment Relations Board (PERB) </td>
                 <td> Repeals an obsolete rule governing award publications and makes technical corrections. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2752,10 +2849,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Eliminating Obsolete Certification Rule for Judges </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Eliminates an unused rule allowing Workers&#39; Compensation Law Judges to certify questions to the Board. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2765,10 +2863,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Rescinding Defunct Medical Appeals Unit Regulations (1 of 2) </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals a regulation governing the Medical Appeals Unit, inactive since at least 2020; functions now sit with the Medical Director&#39;s Office. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2778,10 +2877,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Rescinding Defunct Medical Appeals Unit Regulations (2 of 2) </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals a regulation governing the Medical Appeals Unit, inactive since at least 2020; functions now sit with the Medical Director&#39;s Office. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2791,10 +2891,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Practice Committee Regulations: Podiatry </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals the podiatry practice committee regulation; committee has not convened since at least 2020. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Mandated Boards, Commissions &amp; Councils </td>
@@ -2804,10 +2905,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Practice Committee Regulations: Chiropractic </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals the chiropractic practice committee regulation; committee has not convened since at least 2020. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Mandated Boards, Commissions &amp; Councils </td>
@@ -2817,10 +2919,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Practice Committee Regulations: Psychology </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals the psychology practice committee regulation; committee has not convened since at least 2020. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Mandated Boards, Commissions &amp; Councils </td>
@@ -2830,10 +2933,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Disputed Medical Bill Regulations: Podiatry </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals the podiatry bill dispute process; now handled by the Medical Director&#39;s Office. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2843,10 +2947,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Disputed Medical Bill Regulations: Chiropractic </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals the chiropractic bill dispute process; now handled by the Medical Director&#39;s Office. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2856,10 +2961,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Disputed Medical Bill Regulations: Psychology </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals the psychology bill dispute process; now handled by the Medical Director&#39;s Office. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2869,10 +2975,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Disputed Medical Bill Regulations: Occupational/Physical Therapy </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Repeals the OT/PT bill dispute process; now handled by the Medical Director&#39;s Office. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2882,10 +2989,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Removing Obsolete Third-Party Recovery Rules </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
                 <td> Removes third-party recovery rules superseded by case law, including a legacy $200 funeral expense cap (now $12,500). </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2895,10 +3003,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Repealing Obsolete Transitional Care Funding Rules </td>
                 <td> Office of Mental Health (OMH) </td>
                 <td> Repeals transitional care funding rules for youth aging out of foster care or residential schools; statutory authority expired in the 1990s. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2908,10 +3017,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Updating Public Inspection and Federal Citation Rules </td>
                 <td> Office of Mental Health (OMH) </td>
                 <td> Replaces 1980s federal citations and updates public inspection procedures for agency materials. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2921,10 +3031,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Eliminating Redundant Medicaid Self-Disclosure Filings </td>
                 <td> Office of the Medicaid Inspector General (OMIG) </td>
                 <td> Eliminates self-disclosure statements for providers ineligible for the self-disclosure program. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2934,10 +3045,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Extending Provider Audit Response Deadlines </td>
                 <td> Office of the Medicaid Inspector General (OMIG) </td>
                 <td> Extends Medicaid audit deadlines: draft report objections 30→45 days, draft-to-final 40→55 days, and pre-recoupment period 20→60 days. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -2947,10 +3059,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Rescinding Obsolete Web Advertising Guidance </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Rescinds an unused guideline on vendor advertising and sponsorships on agency websites. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2960,10 +3073,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Eliminating Redundant Social Security Number Guidance </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Rescinds standalone SSN guidance duplicative of the Personal Privacy Protection Law, ahead of an overarching state privacy policy. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2973,10 +3087,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Removing Unnecessary ITS Technology Policies: Technology Purchasing </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Rescinds a redundant internal technology purchasing policy, given ITS&#39;s existing statutory standard-setting authority. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2986,10 +3101,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Removing Unnecessary ITS Technology Policies: Standards-Setting </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Rescinds a redundant internal standards-setting policy, given ITS&#39;s existing statutory standard-setting authority. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -2999,10 +3115,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Removing Unnecessary ITS Technology Policies: Policy Exception Approvals </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Rescinds a redundant internal policy exception approval policy, given ITS&#39;s existing statutory standard-setting authority. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -3012,10 +3129,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Removing Outdated &quot;Contact Us&quot; Page Guidelines </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Removes the standalone Contact Us page standard, now covered by the NYS Universal Web Navigation Standard. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
                 <td> Outdated Requirements/Regulations </td>
@@ -3025,10 +3143,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Combining Digital Identity Credentialing Policy and Guidance </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Merges the digital identity policy and standard into a single policy incorporating updated federal standards. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Consolidate </td>
                 <td> Duplicative or Burdensome Processes </td>
@@ -3038,10 +3157,11 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
             </tr>
         
             <tr>
-                <td> EXPRESS NY Phase 2 </td>
+                
                 <td> Consolidating Acceptable Use Guidance </td>
                 <td> Office of Information Technology Services (ITS) </td>
                 <td> Rescinds the standalone Bring Your Own Device policy and consolidates acceptable use guidance into one policy. </td>
+                <td> EXPRESS NY Phase 2 </td>
                 <td> Guidance/Policy </td>
                 <td> Consolidate </td>
                 <td> Duplicative or Burdensome Processes </td>

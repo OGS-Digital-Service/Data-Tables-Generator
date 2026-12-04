@@ -6,7 +6,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="NYS Digital Service Distraction Free Schools">
     <meta name="generator" content="11ty/eleventy">    
-   
+   <style>
+    :root {
+    --primary-core-blue: #154973;
+    --secondary-core-blue: #457AA5;
+    --link-blue: #004DD1;
+    --tertiary-core-blue: #EFF6FB;
+    --quaternary-blue: #007AC2;
+    --core-accent-yellow: #FACE00;
+    --yellow-alert: #FFE396;
+    --black: #000000;
+    --darkest-gray: #242424;
+    --dark-gray: #62666A;
+    --mid-gray: #D0D0CE;
+    --light-gray: #EDEDED;
+    --white: #FFFFFF;
+    --dark-red-alert: #B32E31;
+    --light-red-alert: #FEC3C3;
+    --success-green: #329d08;
+    --warning-orange: #d4820c;
+  }
+</style>
 <script src="/pagefind/pagefind-ui.js"></script>
     <link href="/css/nysds-utilities.css" rel="stylesheet">
 <link href="/css/tailwind.css" rel="stylesheet">
@@ -45,6 +65,8 @@
     font-size: var(--nys-font-size-sm);
     letter-spacing: var(--nys-space-2px);
     line-height: 1.4rem;
+    text-align: center;
+    max-width: 125px;
 }
 
 .nysds-reset-button:hover {
@@ -96,9 +118,25 @@
     padding: var(--nys-space-100)
 }
 
+.custom-filters {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.custom-select-container {
+    display:flex;
+    flex-direction: column;
+}
+.custom-select {
+    width: 250px;
+}
+
+
 @media (min-width: 768px) {
     .nysds-reset-button {
         margin: 0 var(--nys-space-200);
+        max-width: 125px;
+        text-align: center;
     }
 
     .dt-search {
@@ -115,6 +153,8 @@
         width: 55%;
         margin-right: 3%;
     }
+    
+    
 
 }
 
@@ -138,7 +178,13 @@
 
 
 @media (min-width: 1024px) {
-
+    .custom-filters {
+        flex-direction: row;
+    }
+    
+.custom-select-container {
+    width: 100%;
+}
 
 }
 
