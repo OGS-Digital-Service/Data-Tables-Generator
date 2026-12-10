@@ -24,7 +24,7 @@
                 bottomEnd: null,
                 bottom: 'paging'
             },
-            order: [[0, 'asc']],
+            order: [[3, 'asc']],
             responsive: true,
 
             drawCallback: function () {

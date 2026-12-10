@@ -479,6 +479,7 @@
 .custom-select-container {
     display:flex;
     flex-direction: column;
+    margin: 10px 0;
 }
 .custom-select {
     width: 250px;
@@ -486,11 +487,7 @@
 
 
 @media (min-width: 768px) {
-    .nysds-reset-button {
-        margin: 0 var(--nys-space-200);
-        max-width: 125px;
-        text-align: center;
-    }
+ 
 
     .dt-search {
         width: 100%;
@@ -534,10 +531,17 @@
     .custom-filters {
         flex-direction: row;
     }
+
+       .nysds-reset-button {
+        margin: 0 var(--nys-space-200);
+        max-width: 125px;
+        text-align: center;
+    }
     
-.custom-select-container {
-    width: 100%;
-}
+    .custom-select-container {
+        width: 100%;
+        margin: 0;
+    }
 
 }
 
@@ -1566,7 +1570,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 bottomEnd: null,
                 bottom: 'paging'
             },
-            order: [[0, 'asc']],
+            order: [[3, 'asc']],
             responsive: true,
 
             drawCallback: function () {
@@ -1741,7 +1745,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
 <div class="filters"></div>
 <table id="regReform" class="display">
     <caption>
-        Draft Regulatory reform table
+        Regulatory Reform Searchable Data
     </caption>
     <thead class="">
         <tr>
@@ -3930,7 +3934,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Erosion Hazard Area Designation Appeal Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires an appeal of erosion hazard area designation fee ($50 (per application)). Eliminate. </td>
+                <td> The regulation requires an appeal of erosion hazard area designation fee ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -3944,7 +3948,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Regulated Activity Permit Application Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation imposes an application fee for regulated activity permits (appropriate fee). Eliminate. </td>
+                <td> The regulation imposes an application fee for regulated activity permits (appropriate fee). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -3958,7 +3962,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Permit Compliance and Restoration Bond Requirement </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a bond requirement for permit compliance and restoration (bond). Eliminate. </td>
+                <td> The regulation requires a bond requirement for permit compliance and restoration (bond). The agency will eliminate this bond requirement. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -3972,7 +3976,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Coastal Miscellaneous Project Permit Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a coastal project or activity miscellaneous permit fee ($50 (per application)). Eliminate. </td>
+                <td> The regulation requires a coastal project or activity miscellaneous permit fee ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -3986,7 +3990,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Coastal Structure Construction Permit Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a coastal structure construction permit fee ($40 (per application)). Eliminate. </td>
+                <td> The regulation requires a coastal structure construction permit fee ($40 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4000,7 +4004,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Dock, Pier, and Wharf General Permit Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a dock pier wharf construction general permit fee ($25 (per application)). Eliminate. </td>
+                <td> The regulation requires a dock pier wharf construction general permit fee ($25 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4014,7 +4018,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Dock, Pier, and Wharf Construction on Fill Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a dock pier wharf construction on fill fee ($50 (per application)). Eliminate. </td>
+                <td> The regulation requires a dock pier wharf construction on fill fee ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4028,7 +4032,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Dock, Pier, and Wharf Construction on Piles Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a dock pier wharf construction on piles fee ($35 (per application)). Eliminate. </td>
+                <td> The regulation requires a dock pier wharf construction on piles fee ($35 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4042,7 +4046,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Dredging Fee for Projects Over 100 Cubic Yards </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a dredging project over 100 cubic yards fee ($50 (per application)). Eliminate. </td>
+                <td> The regulation requires a dredging project over 100 cubic yards fee ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4056,7 +4060,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Dredging Fee for Projects Under 100 Cubic Yards </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a dredging project under 100 cubic yards fee ($25 (per application)). Eliminate. </td>
+                <td> The regulation requires a dredging project under 100 cubic yards fee ($25 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4070,7 +4074,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Erosion Protection Structure Fee Over 100 Linear Feet </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires an erosion protection structure fee over 100 linear feet ($100 (per application)). Eliminate. </td>
+                <td> The regulation requires an erosion protection structure fee over 100 linear feet ($100 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4084,7 +4088,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Erosion Protection Structure Fee Under 100 Linear Feet </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires an erosion protection structure fee under 100 linear feet ($50 (per application)). Eliminate. </td>
+                <td> The regulation requires an erosion protection structure fee under 100 linear feet ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4098,7 +4102,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Excavation Fee for Projects Over 100 Cubic Yards </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires an excavation project over 100 cubic yards ($50 (per application)). Eliminate. </td>
+                <td> The regulation requires an excavation project over 100 cubic yards ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4112,7 +4116,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Excavation Fee for Projects Under 100 Cubic Yards </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires an excavation project under 100 cubic yards ($25 (per application)). Eliminate. </td>
+                <td> The regulation requires an excavation project under 100 cubic yards ($25 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4126,7 +4130,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Non-Residential Flood Control Permit Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a flood control permit for non-residential property ($75 (per application)). Eliminate. </td>
+                <td> The regulation requires a flood control permit for non-residential property ($75 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4140,7 +4144,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Residential Flood Control Permit Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a flood control permit for residential property ($25 (per application)). Eliminate. </td>
+                <td> The regulation requires a flood control permit for residential property ($25 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4154,7 +4158,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Outdoor Guide License Application Fee </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires an outdoor guide license application fee ($25 (per application)). Eliminate. </td>
+                <td> The regulation requires an outdoor guide license application fee ($25 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4168,7 +4172,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Snowmobile Permit Fee for Flood Control Lands </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires a snowmobile permit for flood control lands ($25 (per permit)). Eliminate. </td>
+                <td> The regulation requires a snowmobile permit for flood control lands ($25 (per permit)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4182,7 +4186,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Unlisted Project Permit Fee for Coastal Erosion Appeals </td>
                 <td> Department of Environmental Conservation (DEC) </td>
-                <td> The regulation requires an unlisted project or activity permit fee for coastal erosion designation appeals ($50 (per application)). Eliminate. </td>
+                <td> The regulation requires an unlisted project or activity permit fee for coastal erosion designation appeals ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4280,7 +4284,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Expanding Delivery Options for Tissue Destruction Notices </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation requires tissue banks to notify clients by certified mail before destroying stored reproductive tissue. The agency will allow additional options for delivery. </td>
+                <td> The regulation requires tissue banks to notify clients by certified mail before destroying stored reproductive tissue. The agency will allow additional options for delivery (such as regular mail). </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -4294,7 +4298,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Expanding Delivery Options for Radiation Safety Complaint Statements </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation requires the Director to send position statements between workers and licensees by certified mail in informal radiation safety complaint review processes. The agency will allow additional options for delivery. </td>
+                <td> The regulation requires the Director to send position statements between workers and licensees by certified mail in informal radiation safety complaint review processes. The agency will allow additional options for delivery (such as regular mail). </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -4392,7 +4396,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Expanding Delivery Options for HIV Test Result Notifications </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation allows notification of HIV test results to be made by certified restricted delivery mail when repeated efforts to encourage the donor to come in have failed. The agency will allow additional options for delivery. </td>
+                <td> The regulation allows notification of HIV test results to be made by certified restricted delivery mail when repeated efforts to encourage the donor to come in have failed. The agency will allow additional options for delivery (such as regular mail). </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -4784,7 +4788,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Frozen Dessert Vending Machine Permit Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation imposes a permit fee for frozen dessert vending machine operations ($25). Eliminate. </td>
+                <td> The regulation imposes a permit fee for frozen dessert vending machine operations ($25). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4798,7 +4802,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Retail Frozen Dessert Permit Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation imposes a permit fee for retail frozen desserts operations ($25). Eliminate. </td>
+                <td> The regulation imposes a permit fee for retail frozen desserts operations ($25). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4812,7 +4816,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Mobile Frozen Dessert Permit Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation imposes a permit fee for retail frozen dessert mobile operations ($25). Eliminate. </td>
+                <td> The regulation imposes a permit fee for retail frozen dessert mobile operations ($25). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4826,7 +4830,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Frozen Dessert Equipment Facility Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation requires a frozen dessert equipment food service facility fee ($25). Eliminate. </td>
+                <td> The regulation requires a frozen dessert equipment food service facility fee ($25). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4840,7 +4844,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Revising Radiation Installation License Fees </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation imposes a license fee for radiation installation operations (Range from $75 - $1,370). Revise. </td>
+                <td> The regulation imposes a license fee for radiation installation operations (Range from $75 - $1,370). The agency will revise this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -4854,7 +4858,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Revising Late Payment Charge for Radiation License Fees </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation imposes a late payment charge for radiation license fee (1.5% per 30-day period). Revise. </td>
+                <td> The regulation imposes a late payment charge for radiation license fee (1.5% per 30-day period). The agency will revise this charge. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -4868,7 +4872,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Revising Annual Radiation Installation Registration Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation imposes an annual registration fee for radiation installations ($50 (per year)). Revise. </td>
+                <td> The regulation imposes an annual registration fee for radiation installations ($50 (per year)). The agency will revise this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -4882,7 +4886,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Food Service Establishment License and Inspection Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation requires a food service establishment license and inspection fee ($25). Eliminate. </td>
+                <td> The regulation requires a food service establishment license and inspection fee ($25). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4896,7 +4900,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Reciprocal Certification Application Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation requires a reciprocal certification application filing fee (not to exceed $99). Eliminate. </td>
+                <td> The regulation requires a reciprocal certification application filing fee (not to exceed $99). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -4910,7 +4914,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Life Care Community Annual Statement Late Filing Fee </td>
                 <td> Department of Health (DOH) </td>
-                <td> The regulation requires a life care community annual statement late filing fee ($1 per approved independent living unit per day). Eliminate. </td>
+                <td> The regulation requires a life care community annual statement late filing fee ($1 per approved independent living unit per day). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5372,7 +5376,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Defunct Pharmacy Benefit Manager Registration Fee ($8,000) </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation requires a defunct pharmacy benefit manager registration application fee ($8,000). Eliminate. </td>
+                <td> The regulation requires a defunct pharmacy benefit manager registration application fee ($8,000). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5386,7 +5390,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Defunct Pharmacy Benefit Manager Registration Fee ($4,000) </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation requires a defunct pharmacy benefit manager registration application fee ($4,000). Eliminate. </td>
+                <td> The regulation requires a defunct pharmacy benefit manager registration application fee ($4,000). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5400,7 +5404,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Arbitration Service and Processing Fee </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation requires an arbitration service and processing fee ($100 (per claim)). Eliminate. </td>
+                <td> The regulation requires an arbitration service and processing fee ($100 (per claim)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5414,7 +5418,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Purchasing Group Registration Fee </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation requires a purchasing group registration fee ($100). Eliminate. </td>
+                <td> The regulation requires a purchasing group registration fee ($100). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5428,7 +5432,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Insurer Billing Charge for Applicant Arbitration Wins </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation requires an insurer billing charge for an applicant arbitration win ($100 (per disputed claim win)). Eliminate. </td>
+                <td> The regulation requires an insurer billing charge for an applicant arbitration win ($100 (per disputed claim win)). The agency will eliminate this charge. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5442,7 +5446,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Master Arbitrator Compensation Fee for No-Fault Disputes </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation imposes a master arbitrator compensation for no-fault disputes fee ($250 (per case)). Eliminate. </td>
+                <td> The regulation imposes a master arbitrator compensation for no-fault disputes fee ($250 (per case)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5456,7 +5460,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Revising Service and Processing Fee for Paid No-Fault Arbitration Claims </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation requires a service and processing fee for paid no-fault arbitration claims ($100 (per case)). Revise to allow industry panel to set fee subject to agency approval. </td>
+                <td> The regulation requires a service and processing fee for paid no-fault arbitration claims ($100 (per case)). The agency will revise this fee to allow an industry panel to set the fee, subject to agency approval. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -5470,7 +5474,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Service Fee for Legal Documents Served on Purchasing Groups </td>
                 <td> Department of Financial Services (DFS) </td>
-                <td> The regulation requires a service fee for legal documents upon a purchasing group ($20 (per service of legal documents or process)). Eliminate. </td>
+                <td> The regulation requires a service fee for legal documents upon a purchasing group ($20 (per service of legal documents or process)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5652,7 +5656,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Monthly Permit Fee for Overwidth Omnibuses </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation requires a monthly permit fee for overwidth omnibuses ($30 per month per omnibus). Eliminate. </td>
+                <td> The regulation requires a monthly permit fee for overwidth omnibuses ($30 per month per omnibus). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5666,7 +5670,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Handling Fee for Incomplete Overweight Vehicle Permit Applications </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation imposes an administrative handling fee for incomplete overweight vehicle permit applications ($50 (per application)). Eliminate. </td>
+                <td> The regulation imposes an administrative handling fee for incomplete overweight vehicle permit applications ($50 (per application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5680,7 +5684,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Common Carrier Tariff Filing Fee </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation requires a tariff of common carriers filing fee per publication ($5 (per publication)). Eliminate. </td>
+                <td> The regulation requires a tariff of common carriers filing fee per publication ($5 (per publication)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5694,7 +5698,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Overweight Vehicle Permit Amendment Fee </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The guidance imposes a permit amendment request fee for overweight vehicles ($50 (per amendment)). Eliminate. </td>
+                <td> The guidance imposes a permit amendment request fee for overweight vehicles ($50 (per amendment)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
@@ -5708,7 +5712,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Overweight Vehicle New Trailer Addition Fee </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The guidance requires a new trailer addition permit amendment fee for overweight vehicles ($10 or $20 (per new trailer)). Eliminate. </td>
+                <td> The guidance requires a new trailer addition permit amendment fee for overweight vehicles ($10 or $20 (per new trailer)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
@@ -5722,7 +5726,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Overweight Vehicle Short-Term Leasing Amendment Fee </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The guidance requires a short-term leasing permit amendment application fee for overweight vehicles ($100 (per amendment application)). Eliminate. </td>
+                <td> The guidance requires a short-term leasing permit amendment application fee for overweight vehicles ($100 (per amendment application)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
@@ -5736,7 +5740,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Fine for First Diesel Emissions Inspection Violation </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation imposes a fine for first diesel emissions inspection violation ($700 (per violation)). Eliminate. </td>
+                <td> The regulation imposes a fine for first diesel emissions inspection violation ($700 (per violation)). The agency will eliminate this fine. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5750,7 +5754,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Fine for Subsequent Diesel Emissions Violations </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation imposes a fine for subsequent diesel emissions violations ($1,300 (per violation)). Eliminate. </td>
+                <td> The regulation imposes a fine for subsequent diesel emissions violations ($1,300 (per violation)). The agency will eliminate this fine. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5764,7 +5768,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Reduced Fine for First Diesel Emissions Violation </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation requires a reduced fine for first diesel emissions violation ($150.00 (per violation)). Eliminate. </td>
+                <td> The regulation requires a reduced fine for first diesel emissions violation ($150.00 (per violation)). The agency will eliminate this fine. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5778,7 +5782,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Reduced Fine for Subsequent Diesel Emissions Violations </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation requires a reduced fine for subsequent diesel emissions violations ($500 (per violation)). Eliminate. </td>
+                <td> The regulation requires a reduced fine for subsequent diesel emissions violations ($500 (per violation)). The agency will eliminate this fine. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5792,7 +5796,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Dishonored Check Penalty for Overweight Vehicle Fees </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The guidance imposes a permit suspension and penalty for dishonored checks for overweight vehicle fees ($20 (per dishonored check)). Eliminate. </td>
+                <td> The guidance imposes a permit suspension and penalty for dishonored checks for overweight vehicle fees ($20 (per dishonored check)). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
@@ -5806,7 +5810,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Late Filing Charge for Outdoor Advertising Applications </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation imposes a late filing permit charge for outdoor advertising applications (10% of the regular annual fee per month). Eliminate. </td>
+                <td> The regulation imposes a late filing permit charge for outdoor advertising applications (10% of the regular annual fee per month). The agency will eliminate this charge. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5820,7 +5824,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Late Renewal Filing Charge for Outdoor Advertising Permits </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The guidance imposes a late renewal filing charge fee for outdoor advertising permits (10% of the regular annual fee per month). Eliminate. </td>
+                <td> The guidance imposes a late renewal filing charge fee for outdoor advertising permits (10% of the regular annual fee per month). The agency will eliminate this charge. </td>
                 <td> Regulatory Reset </td>
                 <td> Guidance/Policy </td>
                 <td> Repeal/Rescind </td>
@@ -5834,7 +5838,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Late Renewal Charge for Outdoor Advertising Permits </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation imposes a late renewal charge for outdoor advertising permits (10% of the annual fee per month, maximum $50). Eliminate. </td>
+                <td> The regulation imposes a late renewal charge for outdoor advertising permits (10% of the annual fee per month, maximum $50). The agency will eliminate this charge. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -5848,7 +5852,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Sign Permit Renewal Failure Penalty </td>
                 <td> Department of Transportation (DOT) </td>
-                <td> The regulation requires a sign permit renewal failure penalty (10% of the annual fee per month, maximum $50). Eliminate. </td>
+                <td> The regulation requires a sign permit renewal failure penalty (10% of the annual fee per month, maximum $50). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6016,7 +6020,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Annual License Fee for Seasonal Medical Bureaus </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation imposes an annual license fee for seasonal medical bureau operations ($100 per annum). Eliminate. </td>
+                <td> The regulation imposes an annual license fee for seasonal medical bureau operations ($100 per annum). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6030,7 +6034,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Physician Arbitration Fee for Dispute Resolution </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation requires a physician arbitration fee for dispute resolution ($5 (per arbitration case)). Eliminate. </td>
+                <td> The regulation requires a physician arbitration fee for dispute resolution ($5 (per arbitration case)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6044,7 +6048,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Arbitration Fee for Pre-Hearing Settlements </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation requires an arbitration fee for settlement prior to hearing ($5 minimum (per settlement)). Eliminate. </td>
+                <td> The regulation requires an arbitration fee for settlement prior to hearing ($5 minimum (per settlement)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6058,7 +6062,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Adjournment Fee for Subsequent Arbitration Requests </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation requires an adjournment fee for subsequent arbitration requests ($50 (per adjournment)). Eliminate. </td>
+                <td> The regulation requires an adjournment fee for subsequent arbitration requests ($50 (per adjournment)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6072,7 +6076,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Adjournment Fee for Late Hearing Requests </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation requires an adjournment fee for late hearing adjournment requests ($100 (per adjournment)). Eliminate. </td>
+                <td> The regulation requires an adjournment fee for late hearing adjournment requests ($100 (per adjournment)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6086,7 +6090,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Arbitration Fee for Disputed Medical Bills </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation requires an arbitration fee for disputed medical bills (5% of amount payable or $5). Eliminate. </td>
+                <td> The regulation requires an arbitration fee for disputed medical bills (5% of amount payable or $5). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6100,7 +6104,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Annual License Fee </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation imposes an annual license fee ($100 per year). Eliminate. </td>
+                <td> The regulation imposes an annual license fee ($100 per year). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6114,7 +6118,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Arbitrator Penalty for Frivolous Conduct in Reimbursement Arbitration </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation allows an arbitrator to impose a penalty for frivolous or bad-faith conduct in a health insurance reimbursement arbitration (No greater than $1,000). Eliminate. </td>
+                <td> The regulation allows an arbitrator to impose a penalty for frivolous or bad-faith conduct in a health insurance reimbursement arbitration (No greater than $1,000). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6128,7 +6132,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Arbitration Reconsideration Filing Fee </td>
                 <td> Workers&#39; Compensation Board (WCB) </td>
-                <td> The regulation requires an arbitration reconsideration request filing fee ($150). Eliminate. </td>
+                <td> The regulation requires an arbitration reconsideration request filing fee ($150). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6422,7 +6426,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Capping Lottery Ticket Courier Convenience Charges </td>
                 <td> New York State Gaming Commission (Gaming) </td>
-                <td> The regulation imposes a convenience charge for lottery ticket courier services (Courier determined fee). Establish a limit or cap on reasonable service charge. </td>
+                <td> The regulation imposes a convenience charge for lottery ticket courier services (Courier determined fee). The agency will establish a limit or cap on a reasonable service charge. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -6436,7 +6440,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Monthly Penalty for Delinquent Sales Agent Accounts </td>
                 <td> New York State Gaming Commission (Gaming) </td>
-                <td> The regulation requires a monthly penalty for delinquent sales agent accounts (1.5% monthly (18% per annum)). Eliminate. </td>
+                <td> The regulation requires a monthly penalty for delinquent sales agent accounts (1.5% monthly (18% per annum)). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6954,7 +6958,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Preventive Day Care Services Fees </td>
                 <td> Office of Children and Family Services (OCFS) </td>
-                <td> The regulation requires preventive day care services fees (As established by department). Eliminate. </td>
+                <td> The regulation requires preventive day care services fees (As established by department). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6968,7 +6972,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Preventive Homemaker and Support Services Fees </td>
                 <td> Office of Children and Family Services (OCFS) </td>
-                <td> The regulation requires preventive homemaker and support services fees (As established by local social services districts). Eliminate. </td>
+                <td> The regulation requires preventive homemaker and support services fees (As established by local social services districts). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6982,7 +6986,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Penalty for Late or Incomplete Fiscal and Program Reports </td>
                 <td> Office of Children and Family Services (OCFS) </td>
-                <td> The regulation imposes a penalty for late or incomplete fiscal and programmatic reports (5% to 50%). Eliminate. </td>
+                <td> The regulation imposes a penalty for late or incomplete fiscal and programmatic reports (5% to 50%). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -6996,7 +7000,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Penalty for Untimely Submission of Required Forms and Reports </td>
                 <td> Office of Children and Family Services (OCFS) </td>
-                <td> The regulation imposes a penalty for untimely submission of required forms and reports (5% to 50%). Eliminate. </td>
+                <td> The regulation imposes a penalty for untimely submission of required forms and reports (5% to 50%). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7178,7 +7182,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Proposal Submission Fee </td>
                 <td> Homes and Community Renewal (HCR) </td>
-                <td> The regulation requires a nonrefundable submission fee for proposal responses (Not to exceed $1,000 (per proposal submission)). Eliminate. </td>
+                <td> The regulation requires a nonrefundable submission fee for proposal responses (Not to exceed $1,000 (per proposal submission)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7192,7 +7196,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Enforcement Penalties Tied to Expired Executive Order </td>
                 <td> Homes and Community Renewal (HCR) </td>
-                <td> The regulation requires enforcement actions and penalties associated with a defunct executive order (Determined by agency). Eliminate. </td>
+                <td> The regulation requires enforcement actions and penalties associated with a defunct executive order (Determined by agency). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7206,7 +7210,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating License Suspension Tied to Expired Executive Order </td>
                 <td> Homes and Community Renewal (HCR) </td>
-                <td> The regulation imposes a license suspension for childcare program compliance failures associated with a defunct executive order (Determined by agency). Eliminate. </td>
+                <td> The regulation imposes a license suspension for childcare program compliance failures associated with a defunct executive order (Determined by agency). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7220,7 +7224,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Contract Termination Tied to Expired Executive Order </td>
                 <td> Homes and Community Renewal (HCR) </td>
-                <td> The regulation requires a contract termination for childcare program compliance failures associated with a defunct executive order (Determined by agency). Eliminate. </td>
+                <td> The regulation requires a contract termination for childcare program compliance failures associated with a defunct executive order (Determined by agency). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7234,7 +7238,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating State Fund Redirection Tied to Expired Executive Order </td>
                 <td> Homes and Community Renewal (HCR) </td>
-                <td> The regulation requires a state fund redirection for childcare program violations associated with a defunct executive order (Determined by agency). Eliminate. </td>
+                <td> The regulation requires a state fund redirection for childcare program violations associated with a defunct executive order (Determined by agency). The agency will eliminate this penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7296,6 +7300,608 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 <td> Amend </td>
                 <td> Outdated Requirements/Regulations </td>
                 <td> Save Time </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Restructuring Registered Organization Registration Period Fee Based on Activity, Locations, and Grow Size </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a registered organization registration period fee ($200,000 (per registration period)). The agency will revise this fee to be based on activity, number of locations, and size of grow. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Outdoor Tier 5 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an outdoor tier 5 cultivator license fee ($40,000 + $800/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Outdoor Tier 4 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an outdoor tier 4 cultivator license fee ($15,000 + $500/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Outdoor Tier 3 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an outdoor tier 3 cultivator license fee ($6,250 + $350/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Outdoor Tier 2 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an outdoor tier 2 cultivator license fee ($2,500 + $250/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Outdoor Tier 1 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an outdoor tier 1 cultivator license fee ($1,000 + $150/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Mixed Light Tier 5 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a mixed light tier 5 cultivator license fee ($70,000 + $1,400/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Mixed Light Tier 4 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a mixed light tier 4 cultivator license fee ($26,250 + $875/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Mixed Light Tier 3 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a mixed light tier 3 cultivator license fee ($10,940 + $615/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Mixed Light Tier 2 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a mixed light tier 2 cultivator license fee ($4,380 + $440/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Mixed Light Tier 1 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a mixed light tier 1 cultivator license fee ($1,500 + $290/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Indoor Tier 5 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an indoor tier 5 cultivator license fee ($100,000 + $2,000/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Indoor Tier 4 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an indoor tier 4 cultivator license fee ($37,500 + $1,250/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Indoor Tier 3 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an indoor tier 3 cultivator license fee ($15,630 + $880/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Indoor Tier 2 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an indoor tier 2 cultivator license fee ($6,250 + $625/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Indoor Tier 1 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an indoor tier 1 cultivator license fee ($1,750 + $450/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Tier 5 Combination Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a tier 5 combination cultivator license fee ($56,000 + $860/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Tier 4 Combination Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a tier 4 combination cultivator license fee ($21,000 + $585/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Tier 3 Combination Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a tier 3 combination cultivator license fee ($8,750 + $375/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Tier 2 Combination Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a tier 2 combination cultivator license fee ($3,500 + $235/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Tier 1 Combination Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a tier 1 combination cultivator license fee ($1,250 + $150/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Adult-Use Conditional Cultivator Transition License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an adult-use conditional cultivator transition license ($19,000 (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Processor License Tier 1 or Tier 2 Cultivator Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a processor license tier 1 or tier 2 cultivator fee ($500 (per processing premises)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Outdoor Tier 4 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative outdoor tier 4 cultivator license fee ($120,000 + $1,000/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Outdoor Tier 3 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative outdoor tier 3 cultivator license fee ($40,000 + $800/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Outdoor Tier 2 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative outdoor tier 2 cultivator license fee ($15,000 + $500/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Outdoor Tier 1 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative outdoor tier 1 cultivator license fee ($6,250 + $350/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Mixed Light Tier 4 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative mixed light tier 4 cultivator license fee ($210,000 + $1,500/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Mixed Light Tier 3 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative mixed light tier 3 cultivator license fee ($70,000 + $1,400/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Mixed Light Tier 2 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative mixed light tier 2 cultivator license fee ($26,250 + $875/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Mixed Light Tier 1 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative mixed light tier 1 cultivator license fee ($10,940 + $615/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Indoor Tier 3 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative indoor tier 3 cultivator license fee ($100,000 + $2,000/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Indoor Tier 2 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative indoor tier 2 cultivator license fee ($37,500 + $1,250/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Indoor Tier 1 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative indoor tier 1 cultivator license fee ($15,630 + $880/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Combination Tier 4 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative combination tier 4 cultivator license fee ($168,000 + $900/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Combination Tier 3 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative combination tier 3 cultivator license fee ($56,000 + $860/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Combination Tier 2 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative combination tier 2 cultivator license fee ($21,000 + $585/500 square feet). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Cooperative Combination Tier 1 Cultivator License Fee by 50% </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a cooperative combination tier 1 cultivator license fee ($8,750 + $375/500 square feet (per license)). The agency will reduce this fee by 50%. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Adult-Use Distributor License Fee </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires an adult-use distributor license fee ($7,000 (per operating premise)). The agency will reduce this fee. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Processor Licensee Distributor License Fee </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation requires a processor licensee distributor license fee ($2,500 (per operating premise)). The agency will reduce this fee. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Reducing Adult-Use Cultivation Operations License Fee </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation imposes a license fee for adult-use cultivation operations ($40,000 + $800/500 square feet). The agency will reduce this fee. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Restructuring RONDs License Fee Based on Activity, Locations, and Grow Size </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation imposes a license fee for RONDs ($175,000 (per license)). The agency will revise this fee to be based on activity, number of locations, and size of grow. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
+                <td> Recommended Action </td>
+                
+            </tr>
+        
+            <tr>
+                
+                <td> Providing an Additional 50% Fee Reduction for Social and Economic Equity Applicants </td>
+                <td> Office of Cannabis Management (OCM) </td>
+                <td> The regulation imposes a fee reduction for social and economic equity applicants (50% reduction or waiver (per application or license)). The agency will provide an additional 50% fee reduction for social and economic equity applicants. </td>
+                <td> Regulatory Reset </td>
+                <td> Regulatory </td>
+                <td> Amend </td>
+                <td> Fees &amp; Fines </td>
+                <td> Save Money </td>
                 <td> Recommended Action </td>
                 
             </tr>
@@ -7406,7 +8012,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
-                <td> Workforce &amp; Credential Barriers </td>
+                <td> Outdated Requirements/Regulations </td>
                 <td> Save Time </td>
                 <td> Recommended Action </td>
                 
@@ -7658,7 +8264,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
-                <td> Permitting, Licensing &amp; Certification </td>
+                <td> Outdated Requirements/Regulations </td>
                 <td> Save Time </td>
                 <td> Recommended Action </td>
                 
@@ -7672,7 +8278,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
-                <td> Permitting, Licensing &amp; Certification </td>
+                <td> Outdated Requirements/Regulations </td>
                 <td> Save Time </td>
                 <td> Recommended Action </td>
                 
@@ -7682,7 +8288,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Meter Reading Appointment Failure Charge for Certain Residential Customers </td>
                 <td> Department of Public Service (DPS) </td>
-                <td> The regulation requires a meter reading appointment failure charge (not to exceed $25 (per occurrence)). Eliminate for certain residential customers. </td>
+                <td> The regulation requires a meter reading appointment failure charge (not to exceed $25 (per occurrence)). The agency will eliminate this charge for certain residential customers. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -7780,7 +8386,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Sex Offender Registry Subscription Fees for Internet Platforms </td>
                 <td> Division of Criminal Justice Services (DCJS) </td>
-                <td> The regulation requires a subscription fee for commercial internet platforms (e.g., social media apps and websites) voluntarily accessing the state&#39;s sex offender registry (Small Platform: $100/month; Medium Platform: $500/month; Large Platform: $1,000/month; Major Platform: $2,000/month). Eliminate to increase access to registry and promote public safety. </td>
+                <td> The regulation requires a subscription fee for commercial internet platforms (e.g., social media apps and websites) voluntarily accessing the state&#39;s sex offender registry (Small Platform: $100/month; Medium Platform: $500/month; Large Platform: $1,000/month; Major Platform: $2,000/month). The agency will eliminate this fee to increase access to the registry and promote public safety. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7794,7 +8400,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating License Suspension or Contract Termination Tied to Expired Executive Order </td>
                 <td> Division of Criminal Justice Services (DCJS) </td>
-                <td> The regulation imposes a license suspension or contract termination for program non-compliance with executive compensation and administrative expense limits (Determined by the Agency). Eliminate (associated with expired executive order). </td>
+                <td> The regulation imposes a license suspension or contract termination for program non-compliance with executive compensation and administrative expense limits (Determined by the Agency). The agency will eliminate this penalty, which is associated with an expired executive order. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7808,7 +8414,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating License Suspension for Uncured Non-Compliance Tied to Expired Executive Order </td>
                 <td> Division of Criminal Justice Services (DCJS) </td>
-                <td> The regulation imposes a license suspension for failure to cure non-compliance with executive compensation and administrative expense limits (Determined by the Agency). Eliminate (associated with expired executive order). </td>
+                <td> The regulation imposes a license suspension for failure to cure non-compliance with executive compensation and administrative expense limits (Determined by the Agency). The agency will eliminate this penalty, which is associated with an expired executive order. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7822,7 +8428,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Contract Suspension Tied to Expired Executive Order </td>
                 <td> Division of Criminal Justice Services (DCJS) </td>
-                <td> The regulation requires a contract suspension for uncured non-compliance with executive compensation and administrative expense limits (Determined by the Agency). Eliminate (associated with expired executive order). </td>
+                <td> The regulation requires a contract suspension for uncured non-compliance with executive compensation and administrative expense limits (Determined by the Agency). The agency will eliminate this penalty, which is associated with an expired executive order. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -7836,7 +8442,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating State Fund Redirection Tied to Expired Executive Order </td>
                 <td> Division of Criminal Justice Services (DCJS) </td>
-                <td> The regulation requires a state fund redirection for non-compliance with executive compensation and administrative expense limits (Determined by the Agency). Eliminate (associated with expired executive order). </td>
+                <td> The regulation requires a state fund redirection for non-compliance with executive compensation and administrative expense limits (Determined by the Agency). The agency will eliminate this penalty, which is associated with an expired executive order. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8172,7 +8778,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Branch Office License Issuance and Renewal Fee </td>
                 <td> Department of Motor Vehicles (DMV) </td>
-                <td> The regulation requires a branch office license issuance and renewal fee ($1.50 (per full year)). Eliminate. </td>
+                <td> The regulation requires a branch office license issuance and renewal fee ($1.50 (per full year)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8410,7 +9016,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Contract Reporter Annual Subscription Fee </td>
                 <td> Empire State Development (ESD) </td>
-                <td> The regulation requires a New York State contract reporter annual subscription ($125 (annually)). Eliminate. </td>
+                <td> The regulation requires a New York State contract reporter annual subscription ($125 (annually)). The agency will eliminate this subscription fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8424,7 +9030,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating 50% Penalty for Waste Prevention Equipment Transfers Out of State </td>
                 <td> Empire State Development (ESD) </td>
-                <td> The regulation imposes a repayment requirement and penalty for Waste Prevention Program recipients that transfer equipment out of New York State (Any State assistance payment plus interest and a penalty equal to 50% of the principal amount of the program assistance). Eliminate 50% penalty. </td>
+                <td> The regulation imposes a repayment requirement and penalty for Waste Prevention Program recipients that transfer equipment out of New York State (Any State assistance payment plus interest and a penalty equal to 50% of the principal amount of the program assistance). The agency will eliminate the 50% penalty. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -8438,7 +9044,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Limiting Waste Prevention Assistance Repayment to the Project&#39;s Useful Life </td>
                 <td> Empire State Development (ESD) </td>
-                <td> The regulation imposes a repayment requirement for Waste Prevention Assistance Program recipients that make changes to or dispose of the project without prior approval (Any State assistance payment). Revise to apply only to the useful life of the project, not indefinitely. </td>
+                <td> The regulation imposes a repayment requirement for Waste Prevention Assistance Program recipients that make changes to or dispose of the project without prior approval (Any State assistance payment). The agency will revise this repayment requirement to apply only to the useful life of the project, not indefinitely. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -8452,7 +9058,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating 50% Penalty and Limiting Repayment for Waste Prevention Assistance Equipment Transfers </td>
                 <td> Empire State Development (ESD) </td>
-                <td> The regulation imposes a repayment requirement and penalty for Waste Prevention Assistance Program recipients that transfer equipment out of New York State (Any State assistance payment plus interest and a penalty equal to 50% of the State assistance). Eliminate 50% penalty / revise repayment requirement to apply only to the useful life of the project, not indefinitely. </td>
+                <td> The regulation imposes a repayment requirement and penalty for Waste Prevention Assistance Program recipients that transfer equipment out of New York State (Any State assistance payment plus interest and a penalty equal to 50% of the State assistance). The agency will eliminate the 50% penalty and revise the repayment requirement to apply only to the useful life of the project, not indefinitely. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -8466,7 +9072,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Reducing ESD Financing Assistance Application Fee </td>
                 <td> Empire State Development (ESD) </td>
-                <td> The regulation requires a non-refundable application fee for businesses applying for ESD financing assistance under the UDC act. ($250). Reduce to $100. </td>
+                <td> The regulation requires a non-refundable application fee for businesses applying for ESD financing assistance under the UDC act. ($250). The agency will reduce this fee to $100. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Amend </td>
@@ -8732,7 +9338,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Removing Obsolete Fine for Failure to Submit Compliance Statement </td>
                 <td> New York State Energy Research and Development Authority (NYSERDA) </td>
-                <td> The regulation imposes a fine for failure to submit compliance statement (Up to $1,000). Reviewed for removal (obsolete penalty inherited from the abolished State Energy Office in 1995). </td>
+                <td> The regulation imposes a fine for failure to submit compliance statement (Up to $1,000). The agency is reviewing this fine for removal, as it is an obsolete penalty inherited from the State Energy Office, which was abolished in 1995. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8746,7 +9352,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Removing Obsolete Civil Penalty for Emergency Fuel Allocation Violations </td>
                 <td> New York State Energy Research and Development Authority (NYSERDA) </td>
-                <td> The regulation imposes a legacy civil penalty for violating state emergency fuel allocation regulations or orders (No less than $2,500). Reviewed for removal (obsolete penalty inherited from the abolished State Energy Office in 1995). </td>
+                <td> The regulation imposes a legacy civil penalty for violating state emergency fuel allocation regulations or orders (No less than $2,500). The agency is reviewing this penalty for removal, as it is an obsolete penalty inherited from the State Energy Office, which was abolished in 1995. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8760,7 +9366,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Removing Obsolete Fine for Building Lighting Efficiency Non-Compliance </td>
                 <td> New York State Energy Research and Development Authority (NYSERDA) </td>
-                <td> The regulation imposes a fine for non-compliance with building lighting efficiency standards (Up to $1,000). Reviewed for removal (obsolete penalty inherited from the abolished State Energy Office in 1995). </td>
+                <td> The regulation imposes a fine for non-compliance with building lighting efficiency standards (Up to $1,000). The agency is reviewing this fine for removal, as it is an obsolete penalty inherited from the State Energy Office, which was abolished in 1995. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8900,7 +9506,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Telephone Directory Copying Fee </td>
                 <td> Office of General Services (OGS) </td>
-                <td> The regulation requires a telephone directory copying fee ($2.50 each (picked up) or $4.50 each). Eliminate. </td>
+                <td> The regulation requires a telephone directory copying fee ($2.50 each (picked up) or $4.50 each). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8914,7 +9520,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Telephone Directory Pickup Fee </td>
                 <td> Office of General Services (OGS) </td>
-                <td> The regulation requires a telephone directory pickup fee ($2.50 (each picked up)). Eliminate. </td>
+                <td> The regulation requires a telephone directory pickup fee ($2.50 (each picked up)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -8928,7 +9534,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Telephone Directory Prepaid Mail Fee </td>
                 <td> Office of General Services (OGS) </td>
-                <td> The regulation requires a telephone directory prepaid mail fee ($4.50 (each prepaid by mail)). Eliminate. </td>
+                <td> The regulation requires a telephone directory prepaid mail fee ($4.50 (each prepaid by mail)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
@@ -9572,7 +10178,7 @@ html[data-bs-theme="dark"] div.dtr-modal div.dtr-modal-display {
                 
                 <td> Eliminating Arbitrator Panel Request Fee </td>
                 <td> Public Employment Relations Board (PERB) </td>
-                <td> The regulation requires an administrative fee for unions and employers requesting a panel of arbitrators ($50 (per party)). Eliminate. </td>
+                <td> The regulation requires an administrative fee for unions and employers requesting a panel of arbitrators ($50 (per party)). The agency will eliminate this fee. </td>
                 <td> Regulatory Reset </td>
                 <td> Regulatory </td>
                 <td> Repeal/Rescind </td>
