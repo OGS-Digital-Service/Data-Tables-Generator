@@ -21,6 +21,8 @@
     font-size: var(--nys-font-size-sm);
     letter-spacing: var(--nys-space-2px);
     line-height: 1.4rem;
+    text-align: center;
+    max-width: 125px;
 }
 
 .nysds-reset-button:hover {
@@ -72,10 +74,23 @@
     padding: var(--nys-space-100)
 }
 
+.custom-filters {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.custom-select-container {
+    display:flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+.custom-select {
+    width: 250px;
+}
+
+
 @media (min-width: 768px) {
-    .nysds-reset-button {
-        margin: 0 var(--nys-space-200);
-    }
+ 
 
     .dt-search {
         width: 100%;
@@ -91,11 +106,45 @@
         width: 55%;
         margin-right: 3%;
     }
+    
+    
 
 }
 
-@media (min-width: 1024px) {
+.custom-filters label {
+        font-weight: var(--nys-font-weight-bold);
+        margin-inline-end: 0.2rem;
 
+}
+
+.custom-filters select {
+    border-radius: var(--nys-radius-md);
+    border: 1px solid var(--primary-core-blue);
+    padding: var(--nys-space-100);
+    background-color: transparent;
+    color: inherit;
+    margin-left: 3px;
+}
+
+
+
+
+
+@media (min-width: 1024px) {
+    .custom-filters {
+        flex-direction: row;
+    }
+
+       .nysds-reset-button {
+        margin: 0 var(--nys-space-200);
+        max-width: 125px;
+        text-align: center;
+    }
+    
+    .custom-select-container {
+        width: 100%;
+        margin: 0;
+    }
 
 }
 
